@@ -1,0 +1,23 @@
+.cardsContainer {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 40px;
+  padding: 20px;
+}
+
+.cardsContainer > :nth-child(odd) {
+  margin-bottom: 40px;
+}
+
+.cardsContainer > :nth-child(even) {
+  margin-top: 40px;
+}
+.noPosts {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  font-size: 40px;
+  font-weight: 500;
+  height: 100vh;
+}

@@ -1,0 +1,49 @@
+.container {
+  display: flex;
+  justify-content: space-evenly;
+  align-items: center;
+  text-align: center;
+  padding: 25px 0px;
+  position: fixed;
+  width: 100%;
+  top: 0;
+  background-color: #e3e9ee;
+}
+.btn {
+  border: none;
+  border-radius: 20px;
+  padding: 10px 25px;
+  background-color: #9ba4b5;
+  color: white;
+  transition: background-color 0.15s ease-in;
+}
+
+.btn:active {
+  transform: translateY(3px);
+  box-shadow: 0 3px 15px rgba(0, 0, 0, 0.18);
+}
+.btn:focus {
+  outline: none;
+}
+.active {
+  background-color: #659192;
+}
+.search {
+  padding: 10px 20px;
+  font-size: 1rem;
+  width: 300px;
+  border: 1px solid #659192;
+  border-radius: 15px;
+  background: rgba(255, 255, 255, 0.1);
+  backdrop-filter: blur(10px);
+  outline: none;
+  transition: all 0.3s ease;
+}
+
+.search::placeholder {
+  color: black;
+}
+
+.search:focus {
+  box-shadow: 0 5px 20px rgba(0, 0, 0, 0.18);
+}

@@ -1,0 +1,32 @@
+.paginationContainer {
+  display: flex;
+  justify-content: space-evenly;
+  align-items: center;
+  padding: 30px 0px;
+}
+.btn {
+  border: 1px solid #9ba4b5;
+  border-radius: 20px;
+  padding: 10px 25px;
+  transition: background-color 0.15s ease-in, color 0.3s ease-in-out;
+}
+
+.btn:hover,
+.btnNumber:hover,
+.btnActive {
+  border: 1px solid #9ba4b5;
+  background-color: #659192;
+  color: white;
+}
+.btn:active {
+  transform: translateY(3px);
+  box-shadow: 0 3px 15px rgba(0, 0, 0, 0.18);
+}
+.btn:focus,
+.btnNumber:focus {
+  outline: none;
+}
+.btnNumber {
+  border: 1px solid #9ba4b5;
+  border-radius: 20px;
+}
